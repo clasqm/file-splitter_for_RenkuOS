@@ -1,9 +1,15 @@
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
 
+#include <QDir>
 #include <QFileDialog>
+#include <QFileInfo>
+#include <QRegularExpression>
 #include <QShortcut>
 #include <QDebug>
+
+#include <cstdio>
+#include <string>
 
 
 MainWindow::MainWindow(QWidget *parent) :
@@ -66,7 +72,7 @@ void MainWindow::bRunClick(){
   }
   
   outDir = formatPath(outDir);
-  outDir.replace(QRegExp("/$"), "");
+  outDir.remove(QRegularExpression("/$"));
   outDir += "/";
   outFilename = outDir.toStdString() + outFilename;
   
@@ -179,6 +185,6 @@ QString MainWindow::formatPath(QString path){
     QString res = "";
     QFileInfo info(path);
     res = info.absoluteFilePath();
-    res.replace(QRegExp("/$"), "");
+    res.remove(QRegularExpression("/$"));
     return res;
 }
