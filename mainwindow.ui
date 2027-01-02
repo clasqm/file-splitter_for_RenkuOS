@@ -10,6 +10,11 @@
     <height>168</height>
    </rect>
   </property>
+  <property name="font">
+   <font>
+    <pointsize>10</pointsize>
+   </font>
+  </property>
   <property name="windowTitle">
    <string>File Splitter</string>
   </property>
@@ -74,11 +79,6 @@
            <width>0</width>
            <height>30</height>
           </size>
-         </property>
-         <property name="font">
-          <font>
-           <pointsize>10</pointsize>
-          </font>
          </property>
          <property name="text">
           <string/>
@@ -165,11 +165,6 @@
            <height>30</height>
           </size>
          </property>
-         <property name="font">
-          <font>
-           <pointsize>10</pointsize>
-          </font>
-         </property>
          <property name="text">
           <string/>
          </property>
@@ -188,15 +183,6 @@
            <width>80</width>
            <height>35</height>
           </size>
-         </property>
-         <property name="font">
-          <font>
-           <pointsize>8</pointsize>
-           <weight>50</weight>
-           <italic>false</italic>
-           <bold>false</bold>
-           <underline>false</underline>
-          </font>
          </property>
          <property name="text">
           <string>Browse...</string>
@@ -264,11 +250,6 @@
            <height>30</height>
           </size>
          </property>
-         <property name="font">
-          <font>
-           <pointsize>10</pointsize>
-          </font>
-         </property>
          <property name="text">
           <string>out1</string>
          </property>
@@ -317,11 +298,6 @@
            <height>30</height>
           </size>
          </property>
-         <property name="font">
-          <font>
-           <pointsize>10</pointsize>
-          </font>
-         </property>
          <property name="text">
           <string>100</string>
          </property>
@@ -343,11 +319,9 @@
          </property>
          <property name="font">
           <font>
-           <pointsize>9</pointsize>
+           <pointsize>10</pointsize>
            <weight>75</weight>
-           <italic>false</italic>
            <bold>true</bold>
-           <underline>false</underline>
           </font>
          </property>
          <property name="text">
@@ -382,11 +356,6 @@
      <width>0</width>
      <height>25</height>
     </size>
-   </property>
-   <property name="font">
-    <font>
-     <pointsize>9</pointsize>
-    </font>
    </property>
   </widget>
  </widget>
